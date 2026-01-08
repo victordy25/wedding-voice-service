@@ -7,6 +7,7 @@ function ResultPage() {
   const [processing, setProcessing] = useState(true);
   const [progress, setProgress] = useState(0);
   const [weddingInfo, setWeddingInfo] = useState(null);
+  // eslint-disable-next-line no-unused-vars
   const [generatedContent, setGeneratedContent] = useState({
     audioUrl: null,
     videoUrl: null,
